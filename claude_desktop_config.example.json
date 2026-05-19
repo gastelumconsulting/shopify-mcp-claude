@@ -1,0 +1,15 @@
+{
+  "_comentario": "Copia el bloque 'shopify' dentro de mcpServers en tu claude_desktop_config.json real. Cambia la RUTA, la URL de tu tienda y el token. Ver GUIA.md para los detalles.",
+  "mcpServers": {
+    "shopify": {
+      "command": "node",
+      "args": [
+        "/RUTA/ABSOLUTA/A/shopify-mcp-claude/shopify-mcp-server.js"
+      ],
+      "env": {
+        "SHOPIFY_STORE_URL": "https://tu-tienda.myshopify.com",
+        "SHOPIFY_ACCESS_TOKEN": "shpat_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    }
+  }
+}

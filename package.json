@@ -1,0 +1,27 @@
+{
+  "name": "shopify-mcp-claude",
+  "version": "1.0.0",
+  "description": "Servidor MCP que conecta tu tienda Shopify con Claude Desktop. Gestiona productos, colecciones, descuentos y pedidos en lenguaje natural.",
+  "main": "shopify-mcp-server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node shopify-mcp-server.js"
+  },
+  "keywords": [
+    "shopify",
+    "mcp",
+    "claude",
+    "ecommerce",
+    "automatizacion",
+    "ia"
+  ],
+  "author": "AutomatizaPyme (https://automatizapyme.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "node-fetch": "^2.7.0"
+  }
+}
