@@ -15,6 +15,12 @@ escribiéndole a Claude como si fuera tu equipo. Sin código. Sin paneles.
 
 [Instalación rápida](#-instalación-rápida) · [Guía paso a paso](GUIA.md) · [Las 10 herramientas](#-las-10-herramientas) · [Otras plataformas](#-tu-tienda-no-es-shopify) · [AutomatizaPyme](#-hecho-por-automatizapyme)
 
+<br>
+
+<a href="https://calendly.com/gastelumconsulting/sesion-gratuita-60min"><img src="https://img.shields.io/badge/Agenda_una_llamada_gratis-006BFF?style=for-the-badge&logo=calendly&logoColor=white" height="54" alt="Agenda una llamada gratis"></a>
+&nbsp;&nbsp;
+<a href="https://wa.me/34654485366?text=Hola%2C%20vengo%20del%20repo%20de%20Shopify%20MCP%20y%20quiero%20automatizar%20mi%20negocio"><img src="https://img.shields.io/badge/Chatea_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="54" alt="Chatea por WhatsApp"></a>
+
 </div>
 
 ---
@@ -50,6 +56,16 @@ Esto es lo que puedes escribirle a Claude una vez instalado:
 
 Claude lee tu catálogo, filtra, calcula, ejecuta y redacta — todo en orden y en
 segundos. **Lo que ves en pantalla pasa de verdad en tu tienda.**
+
+<div align="center">
+
+**¿Quieres esto funcionando en tu propia tienda?**
+
+<a href="https://calendly.com/gastelumconsulting/sesion-gratuita-60min"><img src="https://img.shields.io/badge/Agenda_una_llamada_gratis-006BFF?style=for-the-badge&logo=calendly&logoColor=white" height="54" alt="Agenda una llamada gratis"></a>
+&nbsp;&nbsp;
+<a href="https://wa.me/34654485366?text=Hola%2C%20vengo%20del%20repo%20de%20Shopify%20MCP%20y%20quiero%20automatizar%20mi%20negocio"><img src="https://img.shields.io/badge/Chatea_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="54" alt="Chatea por WhatsApp"></a>
+
+</div>
 
 ---
 
@@ -124,8 +140,10 @@ cambia la API de cada plataforma:
 > 💡 **¿Usas WooCommerce, PrestaShop u otra plataforma y quieres esto en tu
 > negocio?** En **[AutomatizaPyme](https://automatizapyme.com)** desarrollamos el
 > conector a medida para tu tienda.
->
-> [![Chatea por WhatsApp](https://img.shields.io/badge/Cuéntanos_tu_caso-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/34654485366?text=Hola%2C%20quiero%20conectar%20mi%20tienda%20WooCommerce%20o%20PrestaShop%20con%20Claude)
+
+<p align="center">
+<a href="https://wa.me/34654485366?text=Hola%2C%20quiero%20conectar%20mi%20tienda%20WooCommerce%20o%20PrestaShop%20con%20Claude"><img src="https://img.shields.io/badge/Hablamos_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="54" alt="Hablamos por WhatsApp"></a>
+</p>
 
 ---
 
@@ -194,9 +212,9 @@ las grandes. Este repositorio es un ejemplo de lo que se puede hacer hoy.
 
 ### ¿Quieres llevar esto a tu negocio?
 
-[![Agenda una llamada gratis](https://img.shields.io/badge/Agenda_una_llamada_gratis-006BFF?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/gastelumconsulting/sesion-gratuita-60min)
+<a href="https://calendly.com/gastelumconsulting/sesion-gratuita-60min"><img src="https://img.shields.io/badge/Agenda_una_llamada_gratis-006BFF?style=for-the-badge&logo=calendly&logoColor=white" height="54" alt="Agenda una llamada gratis"></a>
 &nbsp;&nbsp;
-[![Chatea por WhatsApp](https://img.shields.io/badge/Chatea_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/34654485366?text=Hola%2C%20vengo%20del%20repo%20de%20Shopify%20MCP%20y%20quiero%20automatizar%20mi%20negocio)
+<a href="https://wa.me/34654485366?text=Hola%2C%20vengo%20del%20repo%20de%20Shopify%20MCP%20y%20quiero%20automatizar%20mi%20negocio"><img src="https://img.shields.io/badge/Chatea_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="54" alt="Chatea por WhatsApp"></a>
 
 🌐 **[automatizapyme.com](https://automatizapyme.com)**
 
