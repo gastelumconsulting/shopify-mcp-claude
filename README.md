@@ -123,7 +123,9 @@ cambia la API de cada plataforma:
 
 > 💡 **¿Usas WooCommerce, PrestaShop u otra plataforma y quieres esto en tu
 > negocio?** En **[AutomatizaPyme](https://automatizapyme.com)** desarrollamos el
-> conector a medida para tu tienda. [Cuéntanos tu caso →](https://automatizapyme.com)
+> conector a medida para tu tienda.
+>
+> [![Chatea por WhatsApp](https://img.shields.io/badge/Cuéntanos_tu_caso-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/34654485366?text=Hola%2C%20quiero%20conectar%20mi%20tienda%20WooCommerce%20o%20PrestaShop%20con%20Claude)
 
 ---
 
@@ -192,9 +194,11 @@ las grandes. Este repositorio es un ejemplo de lo que se puede hacer hoy.
 
 ### ¿Quieres llevar esto a tu negocio?
 
-**[👉 Agenda una consultoría gratuita en automatizapyme.com](https://automatizapyme.com)**
+[![Agenda una llamada gratis](https://img.shields.io/badge/Agenda_una_llamada_gratis-006BFF?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/gastelumconsulting/sesion-gratuita-60min)
+&nbsp;&nbsp;
+[![Chatea por WhatsApp](https://img.shields.io/badge/Chatea_por_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/34654485366?text=Hola%2C%20vengo%20del%20repo%20de%20Shopify%20MCP%20y%20quiero%20automatizar%20mi%20negocio)
 
-🌐 [automatizapyme.com](https://automatizapyme.com)
+🌐 **[automatizapyme.com](https://automatizapyme.com)**
 
 </div>
 
